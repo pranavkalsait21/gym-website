@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Training Programs | CrossFit, Powerlifting & Cardio | Titan Fitness</title>
+  <meta name="description" content="Explore our specialized workouts, from bodybuilding and high-intensity HIIT to flexibility flow. Calculate your BMI and discover your recommended routine.">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  
+  <script src="js/theme.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/bmi.js" defer></script>
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-bar-content">
+      🔥 SPECIAL PROMOTION: Get 20% Off All Annual Memberships + Free Starter Kit! Join Today! 🔥 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⚡ FREE 3-DAY VIP PASS AVAILABLE NOW - SIGN UP BELOW! ⚡
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">T</div>
+        TITAN <span>FITNESS</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+        <div class="nav-item"><a href="programs.html" class="nav-link active">Programs</a></div>
+        <div class="nav-item"><a href="membership.html" class="nav-link">Membership</a></div>
+        <div class="nav-item"><a href="trainers.html" class="nav-link">Trainers</a></div>
+        <div class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></div>
+        <div class="nav-item"><a href="schedule.html" class="nav-link">Schedule</a></div>
+        <div class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+        <div class="nav-item">
+          <a href="#" class="btn btn-primary ripple-btn" data-open-modal="membership-modal" style="padding: 8px 16px; font-size: 0.8rem;">Join Now</a>
+        </div>
+      </nav>
+
+      <div style="display: flex; align-items: center;">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme">☀️</button>
+        <button class="mobile-nav-toggle" aria-label="Toggle Mobile NavigationMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner reveal-zoom-in">
+    <div class="container">
+      <h1 class="page-title">Workout Programs</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Programs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs list -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-tag">Find Your Path</span>
+        <h2 class="section-title">Specialized Disciplines</h2>
+        <p class="section-desc">We structure workouts into structured categories. Click below to register for customized schedules.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Program 1 -->
+        <div class="card hover-lift reveal-fade-up delay-100" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/workout.png" alt="CrossFit HIIT workout" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Conditioning</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">CrossFit & HIIT</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">High-intensity circuits using kettlebells, rope slams, rowers, and gymnastics to maximize VO2 threshold and fat-burn.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="card hover-lift reveal-fade-up delay-200" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/hero.png" alt="Bodybuilding strength" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Hypertrophy</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">Strength & Bodybuilding</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">Structured progressive overload programs focused on isolations, compound lifting, mechanical tension, and hypertrophy.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+
+        <!-- Program 3 -->
+        <div class="card hover-lift reveal-fade-up delay-300" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/trainer_male.png" alt="Powerlifting and barbell training" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Heavy Lifting</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">Powerlifting & Olympic</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">Master the squat, bench press, deadlift, and clean & jerk. Learn optimal form from certified strength specialists.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+
+        <!-- Program 4 -->
+        <div class="card hover-lift reveal-fade-up delay-100" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/trainer_female.png" alt="Combat MMA training" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Combat</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">MMA & Kickboxing</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">Develop functional agility, reflexes, stamina, and basic self-defense skills using punchbags and striking pads.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+
+        <!-- Program 5 -->
+        <div class="card hover-lift reveal-fade-up delay-200" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/workout.png" alt="Yoga flexibility mobility" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Mobility</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">Yoga & Mobility Flow</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">Decompress your joints, increase structural range of motion, and balance mental stress with standard core flows.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+
+        <!-- Program 6 -->
+        <div class="card hover-lift reveal-fade-up delay-300" style="padding: 0; overflow: hidden; border-radius: var(--border-radius-md);">
+          <div class="img-zoom-container" style="height: 220px;">
+            <img src="images/hero.png" alt="Nutrition coaching consultation" class="img-zoom" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 25px;">
+            <span style="color: var(--accent); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Dietary</span>
+            <h3 style="font-size: 1.25rem; margin: 10px 0; text-transform: uppercase;">Nutrition & Coaching</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">Formulate optimal macronutrient profiles, caloric balances, hydration schedules, and supplement blueprints.</p>
+            <a href="#" class="btn btn-outline ripple-btn" data-open-modal="membership-modal" style="width: 100%; font-size: 0.8rem; padding: 10px 0;">Register Plan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive BMI Calculator Section -->
+  <section class="section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-tag">Diagnostic Tool</span>
+        <h2 class="section-title">BMI & Program Calculator</h2>
+        <p class="section-desc">Calculate your Body Mass Index (BMI) below, and our script will immediately recommend the ideal Titan Fitness program for your goals.</p>
+      </div>
+
+      <div class="bmi-calc-grid">
+        <div class="reveal-slide-left">
+          <form class="bmi-calculator" id="bmi-form">
+            <h3 style="text-transform: uppercase; font-size: 1.3rem; margin-bottom: 25px; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">Body Statistics</h3>
+            
+            <div class="form-group">
+              <label class="form-label" for="bmi-height">Height (in cm)</label>
+              <input type="number" id="bmi-height" name="height" class="form-control" placeholder="e.g. 175" min="100" max="250" required>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="bmi-weight">Weight (in kg)</label>
+              <input type="number" id="bmi-weight" name="weight" class="form-control" placeholder="e.g. 70" min="30" max="250" required>
+            </div>
+            
+            <button type="submit" class="btn btn-primary ripple-btn" style="width: 100%; margin-top: 10px;">Calculate & Recommend</button>
+          </form>
+        </div>
+        
+        <div class="reveal-slide-right">
+          <!-- Initially hidden results block -->
+          <div class="bmi-results" id="bmi-results-box" style="display: none; height: 100%;">
+            <h3 style="text-transform: uppercase; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 5px;">Your Calculated BMI</h3>
+            <div class="bmi-score" id="bmi-result-value">22.4</div>
+            <div class="bmi-status" id="bmi-result-status">Normal Weight</div>
+            
+            <div style="border-top: 1px solid var(--border-color); padding-top: 20px; margin-top: 5px;">
+              <h4 style="text-transform: uppercase; font-size: 0.9rem; margin-bottom: 10px;">Titan Fitness Recommendation:</h4>
+              <p class="bmi-advice" id="bmi-result-advice">Excellent shape! Maintain your physical capacity with high-performance workouts. We recommend trying CrossFit Training or Powerlifting for advanced conditioning.</p>
+            </div>
+          </div>
+          
+          <div class="bmi-results" id="bmi-placeholder-box" style="height: 100%; display: flex; justify-content: center; align-items: center; border-style: dashed; opacity: 0.5;">
+            <p style="text-align: center; color: var(--text-secondary);">Enter your stats on the left to display recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid grid-4">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">T</div>
+            TITAN <span>FITNESS</span>
+          </a>
+          <p>Titan Fitness Club is a premium, results-oriented training facility dedicated to building strength, conditioning, and longevity.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">FB</a>
+            <a href="#" class="social-btn">IG</a>
+            <a href="#" class="social-btn">YT</a>
+            <a href="#" class="social-btn">TW</a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Workout Programs</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="trainers.html">Expert Coaches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Utility</h4>
+          <ul>
+            <li><a href="schedule.html">Class Schedule</a></li>
+            <li><a href="gallery.html">Facility Gallery</a></li>
+            <li><a href="faq.html">FAQs & Help</a></li>
+            <li><a href="blog.html">Fitness Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.8;">
+            📍 102, Hitech City Main Rd, Madhapur, Hyderabad, Telangana 500081<br><br>
+            📞 +91 98765 43210<br><br>
+            ✉️ contact@titanfitness.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Titan Fitness Club. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <button class="back-to-top" aria-label="Scroll Back to Top">▲</button>
+  
+  <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20joining%20Titan%20Fitness%20Club!" target="_blank" class="whatsapp-widget" aria-label="Chat on WhatsApp">
+    💬
+    <div class="whatsapp-badge">1</div>
+  </a>
+
+  <!-- Join Membership Modal -->
+  <div class="modal" id="membership-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title">Join Titan Fitness</h3>
+        <span class="modal-close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <form id="membership-form">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" name="name" class="form-control" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" name="phone" class="form-control" placeholder="Enter your 10 digit mobile number" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Select Membership Plan</label>
+            <select name="program" class="form-control" style="background-color: var(--input-bg);" required>
+              <option value="">Choose a plan...</option>
+              <option value="basic">Basic Club - ₹1,999/mo</option>
+              <option value="elite">Elite Titan - ₹3,499/mo</option>
+              <option value="vip">VIP Platinum - ₹5,999/mo</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary ripple-btn" style="width: 100%; margin-top: 10px;">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Free Trial Pass Modal -->
+  <div class="modal" id="trial-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title">Claim 3-Day VIP Trial</h3>
+        <span class="modal-close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem;">Fill in your details below to instantly generate a 3-day access voucher via email.</p>
+        <form id="trial-form">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" name="email" class="form-control" placeholder="Enter your email address" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" name="phone" class="form-control" placeholder="Enter your phone number" required>
+          </div>
+          <button type="submit" class="btn btn-primary ripple-btn" style="width: 100%; margin-top: 10px;">Claim Free Voucher</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom logic to hide placeholder once calculations trigger -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('bmi-form');
+      const placeholder = document.getElementById('bmi-placeholder-box');
+      if(form && placeholder) {
+        form.addEventListener('submit', () => {
+          placeholder.style.display = 'none';
+        });
+      }
+    });
+  </script>
+</body>
+</html>

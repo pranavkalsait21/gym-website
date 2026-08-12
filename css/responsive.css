@@ -1,0 +1,215 @@
+/* Responsive Breakpoints & Styles */
+
+/* ==========================================
+   Mobile-First Default (Up to 575px)
+   ========================================== */
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .nav-menu {
+    width: 85% !important;
+  }
+  
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .membership-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .timetable-wrapper {
+    overflow-x: auto;
+  }
+
+  .timetable {
+    min-width: 600px;
+  }
+}
+
+/* ==========================================
+   Small Devices (576px and up)
+   ========================================== */
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   Medium Devices (768px and up)
+   ========================================== */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  /* Navigation changes */
+  .mobile-nav-toggle {
+    display: none;
+  }
+
+  .nav-menu {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    background: transparent;
+    width: auto;
+    height: auto;
+    padding: 0;
+    box-shadow: none;
+    align-items: center;
+    border-left: none;
+  }
+
+  .nav-menu.active {
+    transform: none;
+  }
+
+  .nav-item {
+    margin: 0 0 0 20px;
+    opacity: 1;
+    transform: none;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 6px 0;
+  }
+
+  .nav-link::after {
+    display: block;
+  }
+
+  /* Programs Details page grid */
+  .program-detail-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* ==========================================
+   Large Devices (992px and up)
+   ========================================== */
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .nav-item {
+    margin-left: 30px;
+  }
+  
+  .faq-layout {
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+  }
+}
+
+/* ==========================================
+   Extra Large Devices (1200px and up)
+   ========================================== */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+
+  .hero-title {
+    font-size: 4.5rem;
+  }
+}
+
+/* ==========================================
+   Extra Extra Large Devices (1400px and up)
+   ========================================== */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .hero-title {
+    font-size: 5rem;
+  }
+}
